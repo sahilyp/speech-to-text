@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Speech & Audio to Text</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🎙️ Speech & Audio to Text</h1>
+
+      <div class="section">
+        <label for="language">🌍 Choose Language:</label>
+        <select id="language">
+          <option value="en">English</option>
+          <option value="hi">Hindi</option>
+          <option value="es">Spanish</option>
+          <option value="fr">French</option>
+        </select>
+      </div>
+
+      <div class="section">
+        <button id="startBtn">🎤 Start Speech Recognition</button>
+        <button id="stopBtn">🛑 Stop</button>
+        <p id="speechText">Transcript will appear here...</p>
+      </div>
+
+      <div class="section">
+        <label for="audioFile">📂 Upload Audio File:</label>
+        <input type="file" id="audioFile" accept="audio/*" />
+        <button id="uploadBtn">⏳ Transcribe Audio</button>
+        <p id="audioText">Transcription will appear here...</p>
+      </div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
